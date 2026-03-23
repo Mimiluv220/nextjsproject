@@ -64,8 +64,8 @@ const Page = () => {
         className="min-h-screen flex flex-col justify-center items-center"
         style={{ backgroundImage: "url(image/hero.jpg)" }}
       >
-        <p className="text-center text-3xl mt-10">Explore the World</p>
-        <h1>
+        <p className="text-center text-3xl mt-10 font-bold text-white">Explore the World</p>
+        <h1 className="font-semibold text-white text-center text-lg mt-2">
           Discover countries, attractions, weather, and more – all in one place
         </h1>
         <SearchBar />
